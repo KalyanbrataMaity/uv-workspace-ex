@@ -1,0 +1,7 @@
+pyproject.toml
+src/core/news.py
+src/core.egg-info/PKG-INFO
+src/core.egg-info/SOURCES.txt
+src/core.egg-info/dependency_links.txt
+src/core.egg-info/requires.txt
+src/core.egg-info/top_level.txt

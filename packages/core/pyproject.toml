@@ -1,0 +1,7 @@
+[project]
+name = "core"
+version = "0.1.0"
+description = "A news aggregation core library"
+dependencies = [
+    "httpx", "beautifulsoup4"
+]
